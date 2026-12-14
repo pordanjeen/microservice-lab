@@ -1,5 +1,10 @@
 # Microservices Lab Report (Node.js + MySQL)
 
+**Student:** Suppakorn Duangsawat (6807012660238)  
+**Email:** `s6807012660238@email.kmutnb.ac.th`  
+**Repository:** https://github.com/pordanjeen/microservice-lab  
+**Date:** December 14, 2026
+
 ## 1. Automated End-to-End Verification (`node tests/e2e.mjs`)
 
 - **Command:** `node tests/e2e.mjs` (against `http://localhost:8080`)

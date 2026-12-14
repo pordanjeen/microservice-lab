@@ -1,5 +1,8 @@
 # API Gateway Design Document (Step 3.1)
 
+**Student:** Suppakorn Duangsawat (6807012660238)  
+**Email:** `s6807012660238@email.kmutnb.ac.th`  
+**Repository:** https://github.com/pordanjeen/microservice-lab  
 **System:** Online Shop Microservices (Node.js + Express + MySQL)  
 **Public Entry Point:** `http://localhost:8080` (sole published port; backend services run on internal `backend` network)
 
